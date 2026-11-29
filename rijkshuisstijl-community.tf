@@ -272,9 +272,9 @@ resource "vercel_project" "rijkshuisstijl-community" {
 }
 
 resource "vercel_project" "rijkshuisstijl-community-templates" {
-  name                    = "rijkshuisstijl-community-templates"
+  name                    = "rijkshuisstijl-community-website"
   node_version            = "24.x"
-  root_directory          = "apps/rhc-templates/"
+  root_directory          = "apps/rijkshuisstijl-community.nl/"
   enable_preview_feedback = false
 
   git_repository = {
