@@ -1078,12 +1078,6 @@ resource "github_team_members" "community-committer" {
     username = data.github_user.ermenm.username
   }
 
-  # Expertteam prospect
-
-  members {
-    username = data.github_user.YmkeVerschuren.username
-  }
-
   # Leiden folks
   members {
     username = data.github_user.LeidscheJurgen.username
@@ -1113,6 +1107,10 @@ resource "github_team_members" "community-committer" {
 
   members {
     username = data.github_user.julezrulez.username
+  }
+
+  members {
+    username = data.github_user.YmkeVerschuren.username
   }
 
   members {
@@ -1233,6 +1231,10 @@ resource "github_team_members" "expertteam-digitale-toegankelijkheid-committer" 
 
   members {
     username = data.github_user.wouter-ictu.username
+  }
+
+  members {
+    username = data.github_user.YmkeVerschuren.username
   }
 }
 
