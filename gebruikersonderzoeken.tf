@@ -226,7 +226,7 @@ resource "github_repository_environment_deployment_policy" "gebruikersonderzoeke
 
 resource "vercel_project" "gebruikersonderzoeken" {
   name                    = "gebruikersonderzoeken"
-  node_version            = "24.x"
+  node_version            = "26.x"
   root_directory          = "packages/website/"
   enable_preview_feedback = false
 

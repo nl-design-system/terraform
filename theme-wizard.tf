@@ -188,7 +188,7 @@ resource "github_repository_environment_deployment_policy" "theme-wizard-publish
 
 resource "vercel_project" "theme-wizard" {
   name                    = "theme-wizard"
-  node_version            = "24.x"
+  node_version            = "26.x"
   root_directory          = "packages/theme-wizard-website/"
   enable_preview_feedback = false
 
@@ -209,7 +209,7 @@ resource "vercel_project_domain" "theme-wizard" {
 
 resource "vercel_project" "theme-wizard-server" {
   name                                              = "theme-wizard-server"
-  node_version                                      = "24.x"
+  node_version                                      = "26.x"
   automatically_expose_system_environment_variables = true
   root_directory                                    = "packages/theme-wizard-server/"
   enable_preview_feedback                           = false
@@ -231,7 +231,7 @@ resource "vercel_project_domain" "theme-wizard-server" {
 
 resource "vercel_project" "clippy-storybook" {
   name                    = "clippy-storybook"
-  node_version            = "24.x"
+  node_version            = "26.x"
   root_directory          = "packages/clippy-storybook/"
   enable_preview_feedback = false
 
