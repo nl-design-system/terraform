@@ -191,7 +191,7 @@ resource "github_repository_environment" "mijn-services-maintenance" {
 
 resource "vercel_project" "mijn-services" {
   name                    = github_repository.mijn-services.name
-  node_version            = "24.x"
+  node_version            = "26.x"
   root_directory          = "packages/storybook/"
   enable_preview_feedback = false
 

@@ -167,7 +167,7 @@ resource "github_repository_collaborators" "example-with-angular" {
 
 resource "vercel_project" "example-with-angular" {
   name                    = github_repository.example-with-angular.name
-  node_version            = "24.x"
+  node_version            = "26.x"
   enable_preview_feedback = false
 
   git_repository = {
