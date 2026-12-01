@@ -257,7 +257,7 @@ resource "github_repository_environment_deployment_policy" "rijkshuisstijl-commu
 
 resource "vercel_project" "rijkshuisstijl-community" {
   name                    = "rijkshuisstijl-community"
-  node_version            = "24.x"
+  node_version            = "26.x"
   root_directory          = "packages/storybook/"
   enable_preview_feedback = false
 
@@ -273,7 +273,7 @@ resource "vercel_project" "rijkshuisstijl-community" {
 
 resource "vercel_project" "rijkshuisstijl-community-templates" {
   name                    = "rijkshuisstijl-community-website"
-  node_version            = "24.x"
+  node_version            = "26.x"
   root_directory          = "apps/rijkshuisstijl-community.nl/"
   enable_preview_feedback = false
 
@@ -289,7 +289,7 @@ resource "vercel_project" "rijkshuisstijl-community-templates" {
 
 resource "vercel_project" "rijkshuisstijl-community-storybook-angular" {
   name                    = "rijkshuisstijl-community-storybook-angular"
-  node_version            = "24.x"
+  node_version            = "26.x"
   root_directory          = "packages/storybook-angular/"
   enable_preview_feedback = false
 
