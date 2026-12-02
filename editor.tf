@@ -73,6 +73,7 @@ resource "github_repository_ruleset" "editor-main" {
       require_last_push_approval        = true
       required_approving_review_count   = 1
       required_review_thread_resolution = true
+      allowed_merge_methods             = ["rebase", "squash"]
     }
 
     required_status_checks {
