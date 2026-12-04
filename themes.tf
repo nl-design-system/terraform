@@ -370,7 +370,7 @@ resource "github_repository_environment_deployment_policy" "themes-publish-main"
 
 resource "vercel_project" "themes" {
   name                    = github_repository.themes.name
-  node_version            = "24.x"
+  node_version            = "26.x"
   root_directory          = "packages/storybook/"
   enable_preview_feedback = false
 

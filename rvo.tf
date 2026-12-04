@@ -205,7 +205,7 @@ resource "github_repository_environment_deployment_policy" "rvo-publish-main" {
 
 resource "vercel_project" "rvo" {
   name                    = github_repository.rvo.name
-  node_version            = "24.x"
+  node_version            = "26.x"
   root_directory          = "packages/design-system-website/"
   enable_preview_feedback = false
 

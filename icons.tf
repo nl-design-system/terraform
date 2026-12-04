@@ -185,7 +185,7 @@ resource "github_repository_environment_deployment_policy" "icons-publish-main" 
 
 resource "vercel_project" "icons" {
   name                    = github_repository.icons.name
-  node_version            = "24.x"
+  node_version            = "26.x"
   root_directory          = "packages/storybook/"
   enable_preview_feedback = false
 

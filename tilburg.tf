@@ -194,7 +194,7 @@ resource "github_repository_environment_deployment_policy" "tilburg-publish-main
 
 resource "vercel_project" "tilburg" {
   name                    = github_repository.tilburg.name
-  node_version            = "24.x"
+  node_version            = "26.x"
   root_directory          = "packages/storybook/"
   enable_preview_feedback = false
 
