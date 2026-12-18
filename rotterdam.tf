@@ -235,7 +235,7 @@ resource "github_repository_environment_deployment_policy" "rotterdam-publish-ja
 
 resource "vercel_project" "rotterdam" {
   name                    = github_repository.rotterdam.name
-  node_version            = "24.x"
+  node_version            = "26.x"
   root_directory          = "packages/storybook/"
   enable_preview_feedback = false
 
