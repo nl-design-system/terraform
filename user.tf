@@ -378,8 +378,8 @@ data "github_user" "banaan666" {
   username = "banaan666"
 }
 
-data "github_user" "Tim-van-Oudheusden" {
-  username = "Tim-van-Oudheusden"
+data "github_user" "Nine-Ropes-Polarized-Light" {
+  username = "Nine-Ropes-Polarized-Light"
 }
 
 data "github_user" "dvh" {
