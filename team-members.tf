@@ -508,7 +508,7 @@ resource "github_team_members" "tilburg-committer" {
   }
 
   members {
-    username = data.github_user.Tim-van-Oudheusden.username
+    username = data.github_user.Nine-Ropes-Polarized-Light.username
   }
 }
 
@@ -520,7 +520,7 @@ resource "github_team_members" "tilburg-maintainer" {
   }
 
   members {
-    username = data.github_user.Tim-van-Oudheusden.username
+    username = data.github_user.Nine-Ropes-Polarized-Light.username
   }
 }
 
