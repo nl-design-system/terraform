@@ -229,6 +229,28 @@ resource "vercel_project_domain" "theme-wizard-server" {
   domain     = "theme-wizard-server.nl-design-system-community.nl"
 }
 
+resource "vercel_project" "theme-wizard-viewer" {
+  name                                              = "theme-wizard-viewer"
+  node_version                                      = "24.x"
+  automatically_expose_system_environment_variables = true
+  root_directory                                    = "packages/theme-wizard-viewer/"
+  enable_preview_feedback                           = false
+
+  git_repository = {
+    type = "github"
+    repo = github_repository.theme-wizard.full_name
+  }
+
+  vercel_authentication = {
+    deployment_type = "none"
+  }
+}
+
+resource "vercel_project_domain" "theme-wizard-viewer" {
+  project_id = vercel_project.theme-wizard-viewer.id
+  domain     = "theme-wizard-viewer.nl-design-system-community.nl"
+}
+
 resource "vercel_project" "clippy-storybook" {
   name                    = "clippy-storybook"
   node_version            = "24.x"
