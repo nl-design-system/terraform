@@ -189,7 +189,7 @@ resource "github_repository_environment_deployment_policy" "candidate-publish-ma
 
 resource "vercel_project" "candidate" {
   name                    = github_repository.candidate.name
-  node_version            = "24.x"
+  node_version            = "26.x"
   root_directory          = "packages/storybook/"
   enable_preview_feedback = false
 
@@ -205,7 +205,7 @@ resource "vercel_project" "candidate" {
 
 resource "vercel_project" "candidate-storybook-non-conforming" {
   name                    = "candidate-storybook-non-conforming"
-  node_version            = "24.x"
+  node_version            = "26.x"
   root_directory          = "packages/storybook-non-conforming/"
   enable_preview_feedback = false
 
@@ -226,7 +226,7 @@ resource "vercel_project_domain" "candidate-storybook-non-conforming-evil-storyb
 
 resource "vercel_project" "candidate-storybook-test" {
   name                    = "candidate-storybook-test"
-  node_version            = "24.x"
+  node_version            = "26.x"
   root_directory          = "packages/storybook-test/"
   enable_preview_feedback = false
 

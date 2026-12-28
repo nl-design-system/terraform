@@ -158,7 +158,7 @@ resource "github_repository_collaborators" "example" {
 
 resource "vercel_project" "example" {
   name                    = github_repository.example.name
-  node_version            = "24.x"
+  node_version            = "26.x"
   root_directory          = "packages/storybook/"
   enable_preview_feedback = false
 
@@ -174,7 +174,7 @@ resource "vercel_project" "example" {
 
 resource "vercel_project" "example-next" {
   name                    = "${github_repository.example.name}-next"
-  node_version            = "24.x"
+  node_version            = "26.x"
   root_directory          = "apps/next"
   enable_preview_feedback = false
 

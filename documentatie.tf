@@ -266,7 +266,7 @@ resource "github_repository_webhook" "documentatie" {
 
 resource "vercel_project" "documentatie" {
   name                    = "documentatie"
-  node_version            = "24.x"
+  node_version            = "26.x"
   enable_preview_feedback = false
 
   # Skipping deployment for static file branches must be configured at the
@@ -295,7 +295,7 @@ resource "vercel_project_environment_variable" "documentatie-vercel-force-no-bui
 
 resource "vercel_project" "praatmee_codefor_nl" {
   name                    = "praatmee-codefor-nl"
-  node_version            = "24.x"
+  node_version            = "26.x"
   root_directory          = "apps/praatmee.codefor.nl/"
   enable_preview_feedback = false
 

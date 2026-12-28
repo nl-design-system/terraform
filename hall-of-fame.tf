@@ -183,7 +183,7 @@ resource "github_repository_environment_deployment_policy" "hall-of-fame-publish
 
 resource "vercel_project" "hall-of-fame" {
   name                    = github_repository.hall-of-fame.name
-  node_version            = "24.x"
+  node_version            = "26.x"
   root_directory          = "packages/storybook/"
   enable_preview_feedback = false
 

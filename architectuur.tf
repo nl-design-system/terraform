@@ -163,7 +163,7 @@ resource "github_repository_collaborators" "architectuur" {
 
 resource "vercel_project" "architectuur" {
   name                    = github_repository.architectuur.name
-  node_version            = "24.x"
+  node_version            = "26.x"
   enable_preview_feedback = false
 
   git_repository = {

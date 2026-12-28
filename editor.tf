@@ -182,7 +182,7 @@ resource "github_repository_environment_deployment_policy" "editor-publish-main"
 
 resource "vercel_project" "editor" {
   name                    = "editor"
-  node_version            = "24.x"
+  node_version            = "26.x"
   root_directory          = "packages/editor-website/"
   enable_preview_feedback = false
 
